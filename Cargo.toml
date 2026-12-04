@@ -1,0 +1,10 @@
+[package]
+name = "ntru-encrypt"
+version = "0.1.0"
+edition = "2021"
+description = "A pure-Rust implementation of the classic NTRUEncrypt cryptosystem."
+license = "MIT"
+repository = "https://github.com/starboi-63/ntru-encrypt"
+
+[dependencies]
+rand = "0.8.5"
